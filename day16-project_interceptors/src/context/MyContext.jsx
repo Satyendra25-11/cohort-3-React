@@ -9,7 +9,6 @@ const [registeredUsers, setRegisteredUsers] = useState(JSON.parse(localStorage.g
 
 const [loggedInUser, setLoggedInUser] = useState(JSON.parse(localStorage.getItem('loggedInUser')) || null)
 
-
    
 
     return (<AuthContext.Provider value={{registeredUsers ,setRegisteredUsers , loggedInUser, setLoggedInUser}} > { children } </AuthContext.Provider>)
